@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delete Task</title>
+</head>
+<body>
+
+<h2>Delete Task</h2>
+
+<p>Are you sure you want to delete:</p>
+
+<h3>{{ task.title }}</h3>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <button type="submit">
+        Yes, Delete
+    </button>
+
+</form>
+
+<br>
+
+<a href="/">Cancel</a>
+
+</body>
+</html>
